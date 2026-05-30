@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Kwality Katta</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo"><h1>🍜 Kwality Katta</h1></div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html" class="active">Menu</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="bookings.html">Bookings</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <h1>Our Menu</h1>
+        <p>Authentic Maharashtrian Delicacies</p>
+    </section>
+
+    <section class="menu-section">
+        <div class="container">
+            <div class="menu-categories">
+                <button class="category-btn active" onclick="filterMenu('all')">All</button>
+                <button class="category-btn" onclick="filterMenu('breakfast')">Breakfast</button>
+                <button class="category-btn" onclick="filterMenu('main')">Main</button>
+                <button class="category-btn" onclick="filterMenu('snacks')">Snacks</button>
+                <button class="category-btn" onclick="filterMenu('beverages')">Drinks</button>
+            </div>
+
+            <div class="menu-items">
+                <div class="menu-item breakfast" data-category="breakfast">
+                    <h3>Misal Pav</h3>
+                    <p>Spicy curry with buttery pav - signature dish</p>
+                    <span class="price">₹149</span>
+                </div>
+                <div class="menu-item breakfast" data-category="breakfast">
+                    <h3>Misal Rassa</h3>
+                    <p>Traditional misal without pav</p>
+                    <span class="price">₹90</span>
+                </div>
+                <div class="menu-item breakfast" data-category="breakfast">
+                    <h3>Poha</h3>
+                    <p>Flattened rice with onions and peanuts</p>
+                    <span class="price">₹80</span>
+                </div>
+                <div class="menu-item breakfast" data-category="breakfast">
+                    <h3>Jalebi</h3>
+                    <p>Sweet spiral in sugar syrup</p>
+                    <span class="price">₹40</span>
+                </div>
+                <div class="menu-item main" data-category="main">
+                    <h3>Chhole Bhature</h3>
+                    <p>Fluffy bhature with spicy chickpea curry</p>
+                    <span class="price">₹180</span>
+                </div>
+                <div class="menu-item main" data-category="main">
+                    <h3>Veg Tava</h3>
+                    <p>Mixed vegetables on traditional tava</p>
+                    <span class="price">₹150</span>
+                </div>
+                <div class="menu-item main" data-category="main">
+                    <h3>Dal with Rice</h3>
+                    <p>Authentic lentil curry with rice</p>
+                    <span class="price">₹120</span>
+                </div>
+                <div class="menu-item snacks" data-category="snacks">
+                    <h3>Tokri Chat</h3>
+                    <p>Crispy basket with vegetables</p>
+                    <span class="price">₹100</span>
+                </div>
+                <div class="menu-item snacks" data-category="snacks">
+                    <h3>Masala Taak</h3>
+                    <p>Spiced corn snack</p>
+                    <span class="price">₹49</span>
+                </div>
+                <div class="menu-item snacks" data-category="snacks">
+                    <h3>Farsan</h3>
+                    <p>Crunchy savory mix</p>
+                    <span class="price">₹60</span>
+                </div>
+                <div class="menu-item beverages" data-category="beverages">
+                    <h3>Mattha</h3>
+                    <p>Refreshing buttermilk - must try!</p>
+                    <span class="price">₹30</span>
+                </div>
+                <div class="menu-item beverages" data-category="beverages">
+                    <h3>Chaach</h3>
+                    <p>Traditional spiced buttermilk</p>
+                    <span class="price">₹35</span>
+                </div>
+                <div class="menu-item beverages" data-category="beverages">
+                    <h3>Chai</h3>
+                    <p>Hot refreshing tea</p>
+                    <span class="price">₹20</span>
+                </div>
+                <div class="menu-item beverages" data-category="beverages">
+                    <h3>Coffee</h3>
+                    <p>Hot aromatic coffee</p>
+                    <span class="price">₹25</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section"><h3>Kwality Katta</h3><p>Authentic Maharashtrian cuisine</p></div>
+                <div class="footer-section"><h3>Contact</h3><p><a href="tel:+919561579333">+91 9561579333</a></p></div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script>
+        function filterMenu(category) {
+            const items = document.querySelectorAll('.menu-item');
+            const buttons = document.querySelectorAll('.category-btn');
+            buttons.forEach(btn => btn.classList.remove('active'));
+            event.target.classList.add('active');
+            items.forEach(item => {
+                item.style.display = (category === 'all' || item.dataset.category === category) ? 'block' : 'none';
+            });
+        }
+    </script>
+</body>
+</html>

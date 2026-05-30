@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookings - Kwality Katta</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <h1>🍜 Kwality Katta</h1>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="bookings.html" class="active">Bookings</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <h1>Bookings</h1>
+        <p>Reserve Your Table or Hall Today</p>
+    </section>
+
+    <section class="booking-options">
+        <div class="container">
+            <div class="options-grid">
+                <div class="option-card">
+                    <i class="fas fa-chair"></i>
+                    <h3>Table Booking</h3>
+                    <p>Reserve a table for your dining experience</p>
+                    <button class="book-btn" onclick="scrollToForm('table')">Book Table</button>
+                </div>
+                <div class="option-card">
+                    <i class="fas fa-birthday-cake"></i>
+                    <h3>Birthday Party</h3>
+                    <p>Celebrate your special day with us</p>
+                    <button class="book-btn" onclick="scrollToForm('birthday')">Book Hall</button>
+                </div>
+                <div class="option-card">
+                    <i class="fas fa-users"></i>
+                    <h3>Events & Functions</h3>
+                    <p>Host your corporate events and celebrations</p>
+                    <button class="book-btn" onclick="scrollToForm('event')">Book Event</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="table" class="booking-form-section">
+        <div class="container">
+            <div class="form-container">
+                <h2>Table Booking</h2>
+                <p class="form-subtitle">Reserve your table for a delightful dining experience</p>
+                <form class="booking-form" id="tableForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="table-name">Full Name *</label>
+                            <input type="text" id="table-name" name="name" required placeholder="Enter your name">
+                        </div>
+                        <div class="form-group">
+                            <label for="table-email">Email *</label>
+                            <input type="email" id="table-email" name="email" required placeholder="Enter your email">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="table-phone">Phone Number *</label>
+                            <input type="tel" id="table-phone" name="phone" required placeholder="Enter your phone">
+                        </div>
+                        <div class="form-group">
+                            <label for="table-guests">Number of Guests *</label>
+                            <select id="table-guests" name="guests" required>
+                                <option value="">Select guests</option>
+                                <option value="1">1 Guest</option>
+                                <option value="2">2 Guests</option>
+                                <option value="4">4 Guests</option>
+                                <option value="6">6 Guests</option>
+                                <option value="8">8+ Guests</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="table-date">Preferred Date *</label>
+                            <input type="date" id="table-date" name="date" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="table-time">Preferred Time *</label>
+                            <input type="time" id="table-time" name="time" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="table-special">Special Requests</label>
+                        <textarea id="table-special" name="special" placeholder="Any special requirements?"></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Confirm Table Booking</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section id="birthday" class="booking-form-section alternate">
+        <div class="container">
+            <div class="form-container">
+                <h2>Birthday Party Booking</h2>
+                <p class="form-subtitle">Celebrate with authentic Maharashtrian cuisine</p>
+                <form class="booking-form" id="birthdayForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="bday-name">Your Name *</label>
+                            <input type="text" id="bday-name" name="name" required placeholder="Enter your name">
+                        </div>
+                        <div class="form-group">
+                            <label for="bday-person">Birthday Person Name *</label>
+                            <input type="text" id="bday-person" name="person" required placeholder="Birthday person name">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="bday-phone">Phone Number *</label>
+                            <input type="tel" id="bday-phone" name="phone" required placeholder="Phone number">
+                        </div>
+                        <div class="form-group">
+                            <label for="bday-date">Birthday Date *</label>
+                            <input type="date" id="bday-date" name="date" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="bday-guests">Expected Guests *</label>
+                            <select id="bday-guests" name="guests" required>
+                                <option value="">Select</option>
+                                <option value="10">10-20</option>
+                                <option value="30">20-50</option>
+                                <option value="50">50+</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="bday-budget">Budget Range *</label>
+                            <select id="bday-budget" name="budget" required>
+                                <option value="">Select</option>
+                                <option value="5000">₹5,000-10,000</option>
+                                <option value="25000">₹10,000-25,000</option>
+                                <option value="50000">₹25,000+</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="bday-details">Party Details</label>
+                        <textarea id="bday-details" name="details" placeholder="Tell us your plans..."></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Confirm Birthday Booking</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section id="event" class="booking-form-section">
+        <div class="container">
+            <div class="form-container">
+                <h2>Events & Functions Booking</h2>
+                <p class="form-subtitle">Host your corporate events and celebrations</p>
+                <form class="booking-form" id="eventForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="event-name">Your Name *</label>
+                            <input type="text" id="event-name" name="name" required placeholder="Name">
+                        </div>
+                        <div class="form-group">
+                            <label for="event-type">Event Type *</label>
+                            <select id="event-type" name="type" required>
+                                <option value="">Select</option>
+                                <option value="wedding">Wedding/Engagement</option>
+                                <option value="corporate">Corporate</option>
+                                <option value="anniversary">Anniversary</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="event-phone">Phone Number *</label>
+                            <input type="tel" id="event-phone" name="phone" required placeholder="Phone">
+                        </div>
+                        <div class="form-group">
+                            <label for="event-date">Event Date *</label>
+                            <input type="date" id="event-date" name="date" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="event-guests">Expected Guests *</label>
+                        <select id="event-guests" name="guests" required>
+                            <option value="">Select</option>
+                            <option value="50">50-100</option>
+                            <option value="200">100-200</option>
+                            <option value="300">200+</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="event-details">Event Details</label>
+                        <textarea id="event-details" name="details" placeholder="Tell us about your event..."></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Request Event Booking</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="amenities">
+        <div class="container">
+            <h2>Our Amenities</h2>
+            <div class="amenities-grid">
+                <div class="amenity-item">
+                    <i class="fas fa-parking"></i>
+                    <h3>Free Parking</h3>
+                </div>
+                <div class="amenity-item">
+                    <i class="fas fa-wifi"></i>
+                    <h3>Free WiFi</h3>
+                </div>
+                <div class="amenity-item">
+                    <i class="fas fa-microphone"></i>
+                    <h3>Audio System</h3>
+                </div>
+                <div class="amenity-item">
+                    <i class="fas fa-tv"></i>
+                    <h3>Projector</h3>
+                </div>
+                <div class="amenity-item">
+                    <i class="fas fa-utensils"></i>
+                    <h3>Custom Catering</h3>
+                </div>
+                <div class="amenity-item">
+                    <i class="fas fa-star"></i>
+                    <h3>Premium Service</h3>
+                </div>
+                <div class="amenity-item">
+                    <i class="fas fa-birthday-cake"></i>
+                    <h3>Cake Service</h3>
+                </div>
+                <div class="amenity-item">
+                    <i class="fas fa-camera"></i>
+                    <h3>Photo Backdrop</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="pricing">
+        <div class="container">
+            <h2>Booking Packages</h2>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3>Table Booking</h3>
+                    <p class="price">Free</p>
+                    <ul class="features">
+                        <li>✓ Quick reservation</li>
+                        <li>✓ Flexible timing</li>
+                        <li>✓ Priority service</li>
+                        <li>✓ Welcome drink</li>
+                    </ul>
+                    <button onclick="scrollToForm('table')" class="price-btn">Book Now</button>
+                </div>
+                <div class="pricing-card featured">
+                    <div class="featured-badge">Popular</div>
+                    <h3>Birthday Party</h3>
+                    <p class="price">₹5,000+</p>
+                    <ul class="features">
+                        <li>✓ Private space</li>
+                        <li>✓ Custom menu</li>
+                        <li>✓ Cake service</li>
+                        <li>✓ Coordinator</li>
+                    </ul>
+                    <button onclick="scrollToForm('birthday')" class="price-btn">Book Now</button>
+                </div>
+                <div class="pricing-card">
+                    <h3>Event Hosting</h3>
+                    <p class="price">₹25,000+</p>
+                    <ul class="features">
+                        <li>✓ Large hall</li>
+                        <li>✓ Full catering</li>
+                        <li>✓ AV setup</li>
+                        <li>✓ Event team</li>
+                    </ul>
+                    <button onclick="scrollToForm('event')" class="price-btn">Book Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Kwality Katta</h3>
+                    <p>Authentic Maharashtrian cuisine</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <p><a href="tel:+919561579333">+91 9561579333</a></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script>
+        function scrollToForm(formId) {
+            document.getElementById(formId).scrollIntoView({behavior: 'smooth'});
+        }
+
+        ['tableForm', 'birthdayForm', 'eventForm'].forEach(formId => {
+            document.getElementById(formId).addEventListener('submit', function(e) {
+                e.preventDefault();
+                const formData = new FormData(this);
+                let message = 'Hello Kwality Katta! ';
+                formData.forEach((value, key) => {
+                    if (value) message += `${key}: ${value}, `;
+                });
+                window.open(`https://wa.me/919561579333?text=${encodeURIComponent(message)}`, '_blank');
+                this.reset();
+            });
+        });
+    </script>
+</body>
+</html>
