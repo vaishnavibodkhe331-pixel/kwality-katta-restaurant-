@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kwality Katta - Traditional Maharashtrian Restaurant in Nashik">
+    <meta name="keywords" content="restaurant, Nashik, misal pav, Maharashtrian food">
+    <title>Kwality Katta - Fine Dining Experience</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <h1>🍜 Kwality Katta</h1>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#" class="lang-toggle" onclick="toggleLanguage()">हिंदी</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2 class="hero-title">Welcome to Kwality Katta</h2>
+            <p class="hero-subtitle">Authentic Maharashtrian Delicacies Since Today</p>
+            <div class="hero-rating">
+                <span class="stars">★★★★★</span>
+                <span class="rating-text">4.8/5 | 249 Reviews</span>
+            </div>
+            <button class="cta-button" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">Order Now</button>
+        </div>
+        <div class="hero-overlay"></div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about">
+        <div class="container">
+            <h2>About Us</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>At Kwality Katta, we serve authentic Maharashtrian cuisine with a commitment to quality, taste, and excellence. Our signature dishes like Misal Pav, Chhole Bhature, and Poha are prepared fresh daily using premium ingredients.</p>
+                    <p>With our friendly service and comfortable ambience, we promise you a dining experience that keeps you coming back for more.</p>
+                </div>
+                <div class="about-highlights">
+                    <div class="highlight-card">
+                        <i class="fas fa-utensils"></i>
+                        <h3>Fresh Ingredients</h3>
+                        <p>Quality food prepared daily</p>
+                    </div>
+                    <div class="highlight-card">
+                        <i class="fas fa-bolt"></i>
+                        <h3>Fast Service</h3>
+                        <p>Quick and friendly service</p>
+                    </div>
+                    <div class="highlight-card">
+                        <i class="fas fa-smile"></i>
+                        <h3>Authentic Taste</h3>
+                        <p>Traditional recipes perfected</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Dishes -->
+    <section class="popular-dishes">
+        <div class="container">
+            <h2>Our Specialties</h2>
+            <div class="dishes-grid">
+                <div class="dish-card">
+                    <div class="dish-image" style="background: linear-gradient(135deg, #f5a623, #d68910);"></div>
+                    <h3>Misal Pav</h3>
+                    <p>Spicy, authentic, perfectly spiced with buttery pav</p>
+                    <span class="price">₹149</span>
+                </div>
+                <div class="dish-card">
+                    <div class="dish-image" style="background: linear-gradient(135deg, #f8e71c, #e5d34d);"></div>
+                    <h3>Chhole Bhature</h3>
+                    <p>Fluffy, delicious chickpea curry with bhature</p>
+                    <span class="price">₹180</span>
+                </div>
+                <div class="dish-card">
+                    <div class="dish-image" style="background: linear-gradient(135deg, #bd3031, #ff6b6b);"></div>
+                    <h3>Poha</h3>
+                    <p>Light, tasty flattened rice breakfast special</p>
+                    <span class="price">₹80</span>
+                </div>
+                <div class="dish-card">
+                    <div class="dish-image" style="background: linear-gradient(135deg, #f4a460, #ffa500);"></div>
+                    <h3>Mattha</h3>
+                    <p>Refreshing buttermilk - must try!</p>
+                    <span class="price">₹30</span>
+                </div>
+            </div>
+            <a href="menu.html" class="view-menu-btn">View Full Menu</a>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <h2>What Our Customers Say</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial">
+                    <div class="stars">★★★★★</div>
+                    <p>"A great quality of food and service with outdoor atmosphere"</p>
+                    <strong>- Divyesh Patil</strong>
+                </div>
+                <div class="testimonial">
+                    <div class="stars">★★★★★</div>
+                    <p>"Nice place with good quality and quantity. Mattha is super good!"</p>
+                    <strong>- Yash Patil</strong>
+                </div>
+                <div class="testimonial">
+                    <div class="stars">★★★★☆</div>
+                    <p>"I ordered the poha and misal taste is nice according to price"</p>
+                    <strong>- Pradnya Bhamare</strong>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Visit Us Today</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Location</h3>
+                            <p>Shop No. 4-5, Kwality Katta<br>Jatra Hotel, Jatra Chowk<br>Opposite Nivrutti Nagar, Adgaon<br>Panchvati, Nashik - 422003</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>Contact</h3>
+                            <p><a href="tel:+919561579333">+91 9561579333</a></p>
+                            <p><a href="https://wa.me/919561579333" target="_blank" class="whatsapp-link"><i class="fab fa-whatsapp"></i> WhatsApp</a></p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h3>Hours</h3>
+                            <p>Daily: Open - 4:00 AM<br>Open 24/7 for your cravings</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-wallet"></i>
+                        <div>
+                            <h3>Price Range</h3>
+                            <p>₹1 - ₹200 per person</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3751.1234567890!2d73.7908!3d19.9975!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bddeb45678901%3A0x1234567890!2sKwality%20Katta!5e0!3m2!1sen!2sin!4v1234567890" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Kwality Katta</h3>
+                    <p>Authentic Maharashtrian cuisine in the heart of Nashik</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="https://instagram.com/kwalitykattaofficial" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://facebook.com/kwaliykatta" target="_blank"><i class="fab fa-facebook"></i></a>
+                        <a href="https://zomato.com" target="_blank"><i class="fas fa-utensils"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Kwality Katta. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
